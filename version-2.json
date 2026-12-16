@@ -1,0 +1,231 @@
+{
+  "versionCode": 1366,
+  "versionName": "main-1366-007259b",
+  "apkUrl": "https://github.com/Taz1313/nida-home-ota/releases/download/ota-1366-1/nida-home-release.apk",
+  "sha256": "294e85f5c30356fbfd4f09e1daf991eb372c233587ac209f47368e1d264a60cb",
+  "rescueApkUrl": "https://github.com/Taz1313/nida-home-ota/releases/download/ota-1366-1/nida-home-rescue.apk",
+  "rescueSha256": "53c77ce9732565cbcc856c70cb5e7f69b0e88ed63b121077a0d93d7991c2f5a1",
+  "rescueVersionCode": 1366,
+  "notes": {},
+  "latestNotes": {
+    "fr": [
+      "Tout à distance — Coran, volume, invocations, messages de l’écran : tout se pilote depuis le téléphone.",
+      "Nida Kids — Manette, lettres au doigt, histoires et récitation sur le téléphone.",
+      "La configurer — Paramètres, puis Pilotage à distance. Le guide pas à pas : nida-home.com/welcome",
+      "En version bêta — Elle continuera de s’enrichir à chaque mise à jour.",
+      "Mosquée du Prophète — Médine",
+      "Istanbul — Turquie",
+      "Chefchaouen, la ville bleue — Maroc",
+      "Encens du majlis — Thème animé"
+    ],
+    "en": [
+      "Everything, remotely — Quran, volume, remembrances, on-screen messages: everything is controlled from the phone.",
+      "Nida Kids — Game pad, letters traced by finger, stories and recitation on the phone.",
+      "Setting it up — Settings, then Remote control. Step-by-step guide: nida-home.com/welcome",
+      "In beta — It will keep growing with every update.",
+      "The Prophet’s Mosque — Medina",
+      "Istanbul — Turkey",
+      "Chefchaouen, the blue city — Morocco",
+      "Majlis incense — Animated theme"
+    ],
+    "ar": [
+      "كل شيء عن بُعد — القرآن والصوت والأذكار ورسائل الشاشة: كل شيء يُتحكَّم فيه من الهاتف.",
+      "نداء الأطفال — يد التحكّم ورسم الحروف بالإصبع والقصص والتلاوة على الهاتف.",
+      "إعداده — الإعدادات، ثم التحكم عن بعد. الدليل خطوة بخطوة: nida-home.com/welcome",
+      "إصدار تجريبي — وسيستمر في التطوّر مع كل تحديث.",
+      "المسجد النبوي — المدينة المنورة",
+      "إسطنبول — تركيا",
+      "شفشاون، المدينة الزرقاء — المغرب",
+      "بخور المجلس — سمة متحركة"
+    ],
+    "tr": [
+      "Her şey uzaktan — Kur’an, ses, zikirler, ekran mesajları: her şey telefondan yönetilir.",
+      "Nida Kids — Oyun kolu, parmakla harfler, hikâyeler ve tilavet telefonda.",
+      "Kurulum — Ayarlar, ardından Uzaktan kontrol. Adım adım rehber: nida-home.com/welcome",
+      "Beta sürümü — Her güncellemeyle gelişmeye devam edecek.",
+      "Mescid-i Nebevî — Medine",
+      "İstanbul — Türkiye",
+      "Şafşavan, mavi şehir — Fas",
+      "Meclis buhuru — Hareketli tema"
+    ],
+    "de": [
+      "Alles aus der Ferne — Koran, Lautstärke, Dhikr, Bildschirmmeldungen: Alles steuern Sie vom Telefon aus.",
+      "Nida Kids — Controller, Buchstaben mit dem Finger, Geschichten und Rezitation auf dem Telefon.",
+      "Einrichten — Einstellungen, dann Fernsteuerung. Schritt-für-Schritt-Anleitung: nida-home.com/welcome",
+      "Beta-Version — Sie wird mit jedem Update weiter wachsen.",
+      "Prophetenmoschee — Medina",
+      "Istanbul — Türkei",
+      "Chefchaouen, die blaue Stadt — Marokko",
+      "Weihrauch im Madschlis — Animiertes Thema"
+    ]
+  },
+  "latestNotesVersionCode": 1361,
+  "latestNotesVersionName": "main-1361-90d5d32",
+  "pages": [],
+  "latestPages": [
+    {
+      "title": {
+        "fr": "La télécommande évolue",
+        "en": "The remote control evolves",
+        "ar": "جهاز التحكّم يتطوّر",
+        "tr": "Kumanda gelişiyor",
+        "de": "Die Fernbedienung wächst"
+      },
+      "highlights": [
+        {
+          "title": {
+            "fr": "Tout à distance",
+            "en": "Everything, remotely",
+            "ar": "كل شيء عن بُعد",
+            "tr": "Her şey uzaktan",
+            "de": "Alles aus der Ferne"
+          },
+          "text": {
+            "fr": "Coran, volume, invocations, messages de l’écran : tout se pilote depuis le téléphone.",
+            "en": "Quran, volume, remembrances, on-screen messages: everything is controlled from the phone.",
+            "ar": "القرآن والصوت والأذكار ورسائل الشاشة: كل شيء يُتحكَّم فيه من الهاتف.",
+            "tr": "Kur’an, ses, zikirler, ekran mesajları: her şey telefondan yönetilir.",
+            "de": "Koran, Lautstärke, Dhikr, Bildschirmmeldungen: Alles steuern Sie vom Telefon aus."
+          }
+        },
+        {
+          "title": {
+            "fr": "Nida Kids",
+            "en": "Nida Kids",
+            "ar": "نداء الأطفال",
+            "tr": "Nida Kids",
+            "de": "Nida Kids"
+          },
+          "text": {
+            "fr": "Manette, lettres au doigt, histoires et récitation sur le téléphone.",
+            "en": "Game pad, letters traced by finger, stories and recitation on the phone.",
+            "ar": "يد التحكّم ورسم الحروف بالإصبع والقصص والتلاوة على الهاتف.",
+            "tr": "Oyun kolu, parmakla harfler, hikâyeler ve tilavet telefonda.",
+            "de": "Controller, Buchstaben mit dem Finger, Geschichten und Rezitation auf dem Telefon."
+          }
+        },
+        {
+          "title": {
+            "fr": "La configurer",
+            "en": "Setting it up",
+            "ar": "إعداده",
+            "tr": "Kurulum",
+            "de": "Einrichten"
+          },
+          "text": {
+            "fr": "Paramètres, puis Pilotage à distance. Le guide pas à pas : nida-home.com/welcome",
+            "en": "Settings, then Remote control. Step-by-step guide: nida-home.com/welcome",
+            "ar": "الإعدادات، ثم التحكم عن بعد. الدليل خطوة بخطوة: nida-home.com/welcome",
+            "tr": "Ayarlar, ardından Uzaktan kontrol. Adım adım rehber: nida-home.com/welcome",
+            "de": "Einstellungen, dann Fernsteuerung. Schritt-für-Schritt-Anleitung: nida-home.com/welcome"
+          }
+        },
+        {
+          "title": {
+            "fr": "En version bêta",
+            "en": "In beta",
+            "ar": "إصدار تجريبي",
+            "tr": "Beta sürümü",
+            "de": "Beta-Version"
+          },
+          "text": {
+            "fr": "Elle continuera de s’enrichir à chaque mise à jour.",
+            "en": "It will keep growing with every update.",
+            "ar": "وسيستمر في التطوّر مع كل تحديث.",
+            "tr": "Her güncellemeyle gelişmeye devam edecek.",
+            "de": "Sie wird mit jedem Update weiter wachsen."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "fr": "Nouveaux thèmes",
+        "en": "New themes",
+        "ar": "سمات جديدة",
+        "tr": "Yeni temalar",
+        "de": "Neue Themen"
+      },
+      "highlights": [
+        {
+          "title": {
+            "fr": "Mosquée du Prophète",
+            "en": "The Prophet’s Mosque",
+            "ar": "المسجد النبوي",
+            "tr": "Mescid-i Nebevî",
+            "de": "Prophetenmoschee"
+          },
+          "text": {
+            "fr": "Médine",
+            "en": "Medina",
+            "ar": "المدينة المنورة",
+            "tr": "Medine",
+            "de": "Medina"
+          }
+        },
+        {
+          "title": {
+            "fr": "Istanbul",
+            "en": "Istanbul",
+            "ar": "إسطنبول",
+            "tr": "İstanbul",
+            "de": "Istanbul"
+          },
+          "text": {
+            "fr": "Turquie",
+            "en": "Turkey",
+            "ar": "تركيا",
+            "tr": "Türkiye",
+            "de": "Türkei"
+          }
+        },
+        {
+          "title": {
+            "fr": "Chefchaouen, la ville bleue",
+            "en": "Chefchaouen, the blue city",
+            "ar": "شفشاون، المدينة الزرقاء",
+            "tr": "Şafşavan, mavi şehir",
+            "de": "Chefchaouen, die blaue Stadt"
+          },
+          "text": {
+            "fr": "Maroc",
+            "en": "Morocco",
+            "ar": "المغرب",
+            "tr": "Fas",
+            "de": "Marokko"
+          }
+        },
+        {
+          "title": {
+            "fr": "Encens du majlis",
+            "en": "Majlis incense",
+            "ar": "بخور المجلس",
+            "tr": "Meclis buhuru",
+            "de": "Weihrauch im Madschlis"
+          },
+          "text": {
+            "fr": "Thème animé",
+            "en": "Animated theme",
+            "ar": "سمة متحركة",
+            "tr": "Hareketli tema",
+            "de": "Animiertes Thema"
+          }
+        }
+      ]
+    }
+  ],
+  "manifestSequence": 1366,
+  "keyId": "afcfe96d38f7f2c872f85fa249f4d5d3c1f8147dd606fad6b9eb0cc7a9433bcc",
+  "manifestSignature": {
+    "version": 1,
+    "keyId": "afcfe96d38f7f2c872f85fa249f4d5d3c1f8147dd606fad6b9eb0cc7a9433bcc",
+    "payload": "eyJ2ZXJzaW9uQ29kZSI6MTM2NiwidmVyc2lvbk5hbWUiOiJtYWluLTEzNjYtMDA3MjU5YiIsImFwa1VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9UYXoxMzEzL25pZGEtaG9tZS1vdGEvcmVsZWFzZXMvZG93bmxvYWQvb3RhLTEzNjYtMS9uaWRhLWhvbWUtcmVsZWFzZS5hcGsiLCJzaGEyNTYiOiIyOTRlODVmNWMzMDM1NmZiZmQ0ZjA5ZTFkYWY5OTFlYjM3MmMyMzM1ODdhYzIwOWY0NzM2OGUxZDI2NGE2MGNiIiwicmVzY3VlQXBrVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1RhejEzMTMvbmlkYS1ob21lLW90YS9yZWxlYXNlcy9kb3dubG9hZC9vdGEtMTM2Ni0xL25pZGEtaG9tZS1yZXNjdWUuYXBrIiwicmVzY3VlU2hhMjU2IjoiNTNjNzdjZTk3MzI1NjVjYmNjODU2YzcwY2I1ZTdmNjliMGU4OGVkNjNiMTIxMDc3YTBkOTNkNzk5MWMyZjVhMSIsInJlc2N1ZVZlcnNpb25Db2RlIjoxMzY2LCJub3RlcyI6e30sImxhdGVzdE5vdGVzIjp7ImZyIjpbIlRvdXQgw6AgZGlzdGFuY2Ug4oCUIENvcmFuLCB2b2x1bWUsIGludm9jYXRpb25zLCBtZXNzYWdlcyBkZSBs4oCZw6ljcmFuIDogdG91dCBzZSBwaWxvdGUgZGVwdWlzIGxlIHTDqWzDqXBob25lLiIsIk5pZGHCoEtpZHMg4oCUIE1hbmV0dGUsIGxldHRyZXMgYXUgZG9pZ3QsIGhpc3RvaXJlcyBldCByw6ljaXRhdGlvbiBzdXIgbGUgdMOpbMOpcGhvbmUuIiwiTGEgY29uZmlndXJlciDigJQgUGFyYW3DqHRyZXMsIHB1aXMgUGlsb3RhZ2Ugw6AgZGlzdGFuY2UuIExlIGd1aWRlIHBhcyDDoCBwYXMgOiBuaWRhLWhvbWUuY29tL3dlbGNvbWUiLCJFbiB2ZXJzaW9uIGLDqnRhIOKAlCBFbGxlIGNvbnRpbnVlcmEgZGUgc-KAmWVucmljaGlyIMOgIGNoYXF1ZSBtaXNlIMOgIGpvdXIuIiwiTW9zcXXDqWUgZHUgUHJvcGjDqHRlIOKAlCBNw6lkaW5lIiwiSXN0YW5idWwg4oCUIFR1cnF1aWUiLCJDaGVmY2hhb3VlbiwgbGEgdmlsbGUgYmxldWUg4oCUIE1hcm9jIiwiRW5jZW5zIGR1IG1hamxpcyDigJQgVGjDqG1lIGFuaW3DqSJdLCJlbiI6WyJFdmVyeXRoaW5nLCByZW1vdGVseSDigJQgUXVyYW4sIHZvbHVtZSwgcmVtZW1icmFuY2VzLCBvbi1zY3JlZW4gbWVzc2FnZXM6IGV2ZXJ5dGhpbmcgaXMgY29udHJvbGxlZCBmcm9tIHRoZSBwaG9uZS4iLCJOaWRhwqBLaWRzIOKAlCBHYW1lIHBhZCwgbGV0dGVycyB0cmFjZWQgYnkgZmluZ2VyLCBzdG9yaWVzIGFuZCByZWNpdGF0aW9uIG9uIHRoZSBwaG9uZS4iLCJTZXR0aW5nIGl0IHVwIOKAlCBTZXR0aW5ncywgdGhlbiBSZW1vdGUgY29udHJvbC4gU3RlcC1ieS1zdGVwIGd1aWRlOiBuaWRhLWhvbWUuY29tL3dlbGNvbWUiLCJJbiBiZXRhIOKAlCBJdCB3aWxsIGtlZXAgZ3Jvd2luZyB3aXRoIGV2ZXJ5IHVwZGF0ZS4iLCJUaGUgUHJvcGhldOKAmXMgTW9zcXVlIOKAlCBNZWRpbmEiLCJJc3RhbmJ1bCDigJQgVHVya2V5IiwiQ2hlZmNoYW91ZW4sIHRoZSBibHVlIGNpdHkg4oCUIE1vcm9jY28iLCJNYWpsaXMgaW5jZW5zZSDigJQgQW5pbWF0ZWQgdGhlbWUiXSwiYXIiOlsi2YPZhCDYtNmK2KEg2LnZhiDYqNmP2LnYryDigJQg2KfZhNmC2LHYotmGINmI2KfZhNi12YjYqiDZiNin2YTYo9iw2YPYp9ixINmI2LHYs9in2KbZhCDYp9mE2LTYp9i02Kk6INmD2YQg2LTZitihINmK2Y_Yqtit2YPZjtmR2YUg2YHZitmHINmF2YYg2KfZhNmH2KfYqtmBLiIsItmG2K_Yp9ihINin2YTYo9i32YHYp9mEIOKAlCDZitivINin2YTYqtit2YPZkdmFINmI2LHYs9mFINin2YTYrdix2YjZgSDYqNin2YTYpdi12KjYuSDZiNin2YTZgti12LUg2YjYp9mE2KrZhNin2YjYqSDYudmE2Ykg2KfZhNmH2KfYqtmBLiIsItil2LnYr9in2K_ZhyDigJQg2KfZhNil2LnYr9in2K_Yp9iq2Iwg2KvZhSDYp9mE2KrYrdmD2YUg2LnZhiDYqNi52K8uINin2YTYr9mE2YrZhCDYrti32YjYqSDYqNiu2LfZiNipOiBuaWRhLWhvbWUuY29tL3dlbGNvbWUiLCLYpdi12K_Yp9ixINiq2KzYsdmK2KjZiiDigJQg2YjYs9mK2LPYqtmF2LEg2YHZiiDYp9mE2KrYt9mI2ZHYsSDZhdi5INmD2YQg2KrYrdiv2YrYqy4iLCLYp9mE2YXYs9is2K8g2KfZhNmG2KjZiNmKIOKAlCDYp9mE2YXYr9mK2YbYqSDYp9mE2YXZhtmI2LHYqSIsItil2LPYt9mG2KjZiNmEIOKAlCDYqtix2YPZitinIiwi2LTZgdi02KfZiNmG2Iwg2KfZhNmF2K_ZitmG2Kkg2KfZhNiy2LHZgtin2KEg4oCUINin2YTZhdi62LHYqCIsItio2K7ZiNixINin2YTZhdis2YTYsyDigJQg2LPZhdipINmF2KrYrdix2YPYqSJdLCJ0ciI6WyJIZXIgxZ9leSB1emFrdGFuIOKAlCBLdXLigJlhbiwgc2VzLCB6aWtpcmxlciwgZWtyYW4gbWVzYWpsYXLEsTogaGVyIMWfZXkgdGVsZWZvbmRhbiB5w7ZuZXRpbGlyLiIsIk5pZGHCoEtpZHMg4oCUIE95dW4ga29sdSwgcGFybWFrbGEgaGFyZmxlciwgaGlrw6J5ZWxlciB2ZSB0aWxhdmV0IHRlbGVmb25kYS4iLCJLdXJ1bHVtIOKAlCBBeWFybGFyLCBhcmTEsW5kYW4gVXpha3RhbiBrb250cm9sLiBBZMSxbSBhZMSxbSByZWhiZXI6IG5pZGEtaG9tZS5jb20vd2VsY29tZSIsIkJldGEgc8O8csO8bcO8IOKAlCBIZXIgZ8O8bmNlbGxlbWV5bGUgZ2VsacWfbWV5ZSBkZXZhbSBlZGVjZWsuIiwiTWVzY2lkLWkgTmViZXbDriDigJQgTWVkaW5lIiwixLBzdGFuYnVsIOKAlCBUw7xya2l5ZSIsIsWeYWbFn2F2YW4sIG1hdmkgxZ9laGlyIOKAlCBGYXMiLCJNZWNsaXMgYnVodXJ1IOKAlCBIYXJla2V0bGkgdGVtYSJdLCJkZSI6WyJBbGxlcyBhdXMgZGVyIEZlcm5lIOKAlCBLb3JhbiwgTGF1dHN0w6Rya2UsIERoaWtyLCBCaWxkc2NoaXJtbWVsZHVuZ2VuOiBBbGxlcyBzdGV1ZXJuIFNpZSB2b20gVGVsZWZvbiBhdXMuIiwiTmlkYcKgS2lkcyDigJQgQ29udHJvbGxlciwgQnVjaHN0YWJlbiBtaXQgZGVtIEZpbmdlciwgR2VzY2hpY2h0ZW4gdW5kIFJleml0YXRpb24gYXVmIGRlbSBUZWxlZm9uLiIsIkVpbnJpY2h0ZW4g4oCUIEVpbnN0ZWxsdW5nZW4sIGRhbm4gRmVybnN0ZXVlcnVuZy4gU2Nocml0dC1mw7xyLVNjaHJpdHQtQW5sZWl0dW5nOiBuaWRhLWhvbWUuY29tL3dlbGNvbWUiLCJCZXRhLVZlcnNpb24g4oCUIFNpZSB3aXJkIG1pdCBqZWRlbSBVcGRhdGUgd2VpdGVyIHdhY2hzZW4uIiwiUHJvcGhldGVubW9zY2hlZSDigJQgTWVkaW5hIiwiSXN0YW5idWwg4oCUIFTDvHJrZWkiLCJDaGVmY2hhb3VlbiwgZGllIGJsYXVlIFN0YWR0IOKAlCBNYXJva2tvIiwiV2VpaHJhdWNoIGltIE1hZHNjaGxpcyDigJQgQW5pbWllcnRlcyBUaGVtYSJdfSwibGF0ZXN0Tm90ZXNWZXJzaW9uQ29kZSI6MTM2MSwibGF0ZXN0Tm90ZXNWZXJzaW9uTmFtZSI6Im1haW4tMTM2MS05MGQ1ZDMyIiwicGFnZXMiOltdLCJsYXRlc3RQYWdlcyI6W3sidGl0bGUiOnsiZnIiOiJMYSB0w6lsw6ljb21tYW5kZSDDqXZvbHVlIiwiZW4iOiJUaGUgcmVtb3RlIGNvbnRyb2wgZXZvbHZlcyIsImFyIjoi2KzZh9in2LIg2KfZhNiq2K3Zg9mR2YUg2YrYqti32YjZkdixIiwidHIiOiJLdW1hbmRhIGdlbGnFn2l5b3IiLCJkZSI6IkRpZSBGZXJuYmVkaWVudW5nIHfDpGNoc3QifSwiaGlnaGxpZ2h0cyI6W3sidGl0bGUiOnsiZnIiOiJUb3V0IMOgIGRpc3RhbmNlIiwiZW4iOiJFdmVyeXRoaW5nLCByZW1vdGVseSIsImFyIjoi2YPZhCDYtNmK2KEg2LnZhiDYqNmP2LnYryIsInRyIjoiSGVyIMWfZXkgdXpha3RhbiIsImRlIjoiQWxsZXMgYXVzIGRlciBGZXJuZSJ9LCJ0ZXh0Ijp7ImZyIjoiQ29yYW4sIHZvbHVtZSwgaW52b2NhdGlvbnMsIG1lc3NhZ2VzIGRlIGzigJnDqWNyYW4gOiB0b3V0IHNlIHBpbG90ZSBkZXB1aXMgbGUgdMOpbMOpcGhvbmUuIiwiZW4iOiJRdXJhbiwgdm9sdW1lLCByZW1lbWJyYW5jZXMsIG9uLXNjcmVlbiBtZXNzYWdlczogZXZlcnl0aGluZyBpcyBjb250cm9sbGVkIGZyb20gdGhlIHBob25lLiIsImFyIjoi2KfZhNmC2LHYotmGINmI2KfZhNi12YjYqiDZiNin2YTYo9iw2YPYp9ixINmI2LHYs9in2KbZhCDYp9mE2LTYp9i02Kk6INmD2YQg2LTZitihINmK2Y_Yqtit2YPZjtmR2YUg2YHZitmHINmF2YYg2KfZhNmH2KfYqtmBLiIsInRyIjoiS3Vy4oCZYW4sIHNlcywgemlraXJsZXIsIGVrcmFuIG1lc2FqbGFyxLE6IGhlciDFn2V5IHRlbGVmb25kYW4gecO2bmV0aWxpci4iLCJkZSI6IktvcmFuLCBMYXV0c3TDpHJrZSwgRGhpa3IsIEJpbGRzY2hpcm1tZWxkdW5nZW46IEFsbGVzIHN0ZXVlcm4gU2llIHZvbSBUZWxlZm9uIGF1cy4ifX0seyJ0aXRsZSI6eyJmciI6Ik5pZGHCoEtpZHMiLCJlbiI6Ik5pZGHCoEtpZHMiLCJhciI6ItmG2K_Yp9ihINin2YTYo9i32YHYp9mEIiwidHIiOiJOaWRhwqBLaWRzIiwiZGUiOiJOaWRhwqBLaWRzIn0sInRleHQiOnsiZnIiOiJNYW5ldHRlLCBsZXR0cmVzIGF1IGRvaWd0LCBoaXN0b2lyZXMgZXQgcsOpY2l0YXRpb24gc3VyIGxlIHTDqWzDqXBob25lLiIsImVuIjoiR2FtZSBwYWQsIGxldHRlcnMgdHJhY2VkIGJ5IGZpbmdlciwgc3RvcmllcyBhbmQgcmVjaXRhdGlvbiBvbiB0aGUgcGhvbmUuIiwiYXIiOiLZitivINin2YTYqtit2YPZkdmFINmI2LHYs9mFINin2YTYrdix2YjZgSDYqNin2YTYpdi12KjYuSDZiNin2YTZgti12LUg2YjYp9mE2KrZhNin2YjYqSDYudmE2Ykg2KfZhNmH2KfYqtmBLiIsInRyIjoiT3l1biBrb2x1LCBwYXJtYWtsYSBoYXJmbGVyLCBoaWvDonllbGVyIHZlIHRpbGF2ZXQgdGVsZWZvbmRhLiIsImRlIjoiQ29udHJvbGxlciwgQnVjaHN0YWJlbiBtaXQgZGVtIEZpbmdlciwgR2VzY2hpY2h0ZW4gdW5kIFJleml0YXRpb24gYXVmIGRlbSBUZWxlZm9uLiJ9fSx7InRpdGxlIjp7ImZyIjoiTGEgY29uZmlndXJlciIsImVuIjoiU2V0dGluZyBpdCB1cCIsImFyIjoi2KXYudiv2KfYr9mHIiwidHIiOiJLdXJ1bHVtIiwiZGUiOiJFaW5yaWNodGVuIn0sInRleHQiOnsiZnIiOiJQYXJhbcOodHJlcywgcHVpcyBQaWxvdGFnZSDDoCBkaXN0YW5jZS4gTGUgZ3VpZGUgcGFzIMOgIHBhcyA6IG5pZGEtaG9tZS5jb20vd2VsY29tZSIsImVuIjoiU2V0dGluZ3MsIHRoZW4gUmVtb3RlIGNvbnRyb2wuIFN0ZXAtYnktc3RlcCBndWlkZTogbmlkYS1ob21lLmNvbS93ZWxjb21lIiwiYXIiOiLYp9mE2KXYudiv2KfYr9in2KrYjCDYq9mFINin2YTYqtit2YPZhSDYudmGINio2LnYry4g2KfZhNiv2YTZitmEINiu2LfZiNipINio2K7Yt9mI2Kk6IG5pZGEtaG9tZS5jb20vd2VsY29tZSIsInRyIjoiQXlhcmxhciwgYXJkxLFuZGFuIFV6YWt0YW4ga29udHJvbC4gQWTEsW0gYWTEsW0gcmVoYmVyOiBuaWRhLWhvbWUuY29tL3dlbGNvbWUiLCJkZSI6IkVpbnN0ZWxsdW5nZW4sIGRhbm4gRmVybnN0ZXVlcnVuZy4gU2Nocml0dC1mw7xyLVNjaHJpdHQtQW5sZWl0dW5nOiBuaWRhLWhvbWUuY29tL3dlbGNvbWUifX0seyJ0aXRsZSI6eyJmciI6IkVuIHZlcnNpb24gYsOqdGEiLCJlbiI6IkluIGJldGEiLCJhciI6Itil2LXYr9in2LEg2KrYrNix2YrYqNmKIiwidHIiOiJCZXRhIHPDvHLDvG3DvCIsImRlIjoiQmV0YS1WZXJzaW9uIn0sInRleHQiOnsiZnIiOiJFbGxlIGNvbnRpbnVlcmEgZGUgc-KAmWVucmljaGlyIMOgIGNoYXF1ZSBtaXNlIMOgIGpvdXIuIiwiZW4iOiJJdCB3aWxsIGtlZXAgZ3Jvd2luZyB3aXRoIGV2ZXJ5IHVwZGF0ZS4iLCJhciI6ItmI2LPZitiz2KrZhdixINmB2Yog2KfZhNiq2LfZiNmR2LEg2YXYuSDZg9mEINiq2K3Yr9mK2KsuIiwidHIiOiJIZXIgZ8O8bmNlbGxlbWV5bGUgZ2VsacWfbWV5ZSBkZXZhbSBlZGVjZWsuIiwiZGUiOiJTaWUgd2lyZCBtaXQgamVkZW0gVXBkYXRlIHdlaXRlciB3YWNoc2VuLiJ9fV19LHsidGl0bGUiOnsiZnIiOiJOb3V2ZWF1eCB0aMOobWVzIiwiZW4iOiJOZXcgdGhlbWVzIiwiYXIiOiLYs9mF2KfYqiDYrNiv2YrYr9ipIiwidHIiOiJZZW5pIHRlbWFsYXIiLCJkZSI6Ik5ldWUgVGhlbWVuIn0sImhpZ2hsaWdodHMiOlt7InRpdGxlIjp7ImZyIjoiTW9zcXXDqWUgZHUgUHJvcGjDqHRlIiwiZW4iOiJUaGUgUHJvcGhldOKAmXMgTW9zcXVlIiwiYXIiOiLYp9mE2YXYs9is2K8g2KfZhNmG2KjZiNmKIiwidHIiOiJNZXNjaWQtaSBOZWJldsOuIiwiZGUiOiJQcm9waGV0ZW5tb3NjaGVlIn0sInRleHQiOnsiZnIiOiJNw6lkaW5lIiwiZW4iOiJNZWRpbmEiLCJhciI6Itin2YTZhdiv2YrZhtipINin2YTZhdmG2YjYsdipIiwidHIiOiJNZWRpbmUiLCJkZSI6Ik1lZGluYSJ9fSx7InRpdGxlIjp7ImZyIjoiSXN0YW5idWwiLCJlbiI6IklzdGFuYnVsIiwiYXIiOiLYpdiz2LfZhtio2YjZhCIsInRyIjoixLBzdGFuYnVsIiwiZGUiOiJJc3RhbmJ1bCJ9LCJ0ZXh0Ijp7ImZyIjoiVHVycXVpZSIsImVuIjoiVHVya2V5IiwiYXIiOiLYqtix2YPZitinIiwidHIiOiJUw7xya2l5ZSIsImRlIjoiVMO8cmtlaSJ9fSx7InRpdGxlIjp7ImZyIjoiQ2hlZmNoYW91ZW4sIGxhIHZpbGxlIGJsZXVlIiwiZW4iOiJDaGVmY2hhb3VlbiwgdGhlIGJsdWUgY2l0eSIsImFyIjoi2LTZgdi02KfZiNmG2Iwg2KfZhNmF2K_ZitmG2Kkg2KfZhNiy2LHZgtin2KEiLCJ0ciI6IsWeYWbFn2F2YW4sIG1hdmkgxZ9laGlyIiwiZGUiOiJDaGVmY2hhb3VlbiwgZGllIGJsYXVlIFN0YWR0In0sInRleHQiOnsiZnIiOiJNYXJvYyIsImVuIjoiTW9yb2NjbyIsImFyIjoi2KfZhNmF2LrYsdioIiwidHIiOiJGYXMiLCJkZSI6Ik1hcm9ra28ifX0seyJ0aXRsZSI6eyJmciI6IkVuY2VucyBkdSBtYWpsaXMiLCJlbiI6Ik1hamxpcyBpbmNlbnNlIiwiYXIiOiLYqNiu2YjYsSDYp9mE2YXYrNmE2LMiLCJ0ciI6Ik1lY2xpcyBidWh1cnUiLCJkZSI6IldlaWhyYXVjaCBpbSBNYWRzY2hsaXMifSwidGV4dCI6eyJmciI6IlRow6htZSBhbmltw6kiLCJlbiI6IkFuaW1hdGVkIHRoZW1lIiwiYXIiOiLYs9mF2Kkg2YXYqtit2LHZg9ipIiwidHIiOiJIYXJla2V0bGkgdGVtYSIsImRlIjoiQW5pbWllcnRlcyBUaGVtYSJ9fV19XSwibWFuaWZlc3RTZXF1ZW5jZSI6MTM2Niwia2V5SWQiOiJhZmNmZTk2ZDM4ZjdmMmM4NzJmODVmYTI0OWY0ZDVkM2MxZjgxNDdkZDYwNmZhZDZiOWViMGNjN2E5NDMzYmNjIn0",
+    "signature": "MEUCIDWKoyj-S_oUcW_D4H1yE--DZ0Ve9SU6WWanm5-tsfZuAiEA6lVPRcPX3NpNilEsBBmZkf6cmbHTo2YYu547o9SNNGQ",
+    "keyCertificate": {
+      "rootKeyId": "5d70987ed5024bb408fd072b1729f1785ddbf04890411e7b30d981eacde2f906",
+      "keyId": "afcfe96d38f7f2c872f85fa249f4d5d3c1f8147dd606fad6b9eb0cc7a9433bcc",
+      "publicKeySpkiBase64Url": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwK3tuGZbZ_m6UT5-KKpl-zZIG6O-7Bc769dYSCN8Ng9FLRizUrQsFeN1TlxaXld3obPmh5a5AMMB-YGCfJHLvA",
+      "signature": "MEUCIBtpn5K7IvYJtQ05fYQHCw3tHHKnRinBI8LxvAr_v7V2AiEAz19KDHadi2JwvcxSEynKSSfpVbOqLH7VRIDVU3nSzJI"
+    }
+  }
+}
